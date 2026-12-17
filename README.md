@@ -1,4 +1,4 @@
-  #  Disk Detective — Smart Storage Investigator
+   #  Disk Detective — Smart Storage Investigator
 
 <p align="center">
   <strong>Explore Your Storage. Discover What's Taking Up Space.</strong>
